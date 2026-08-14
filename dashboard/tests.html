@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tests - MentorQ</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="dashboard-sidebar">
+            <!-- Same sidebar as dashboard/index.html -->
+        </aside>
+        
+        <main class="dashboard-main">
+            <h1>Test Portal</h1>
+            <p class="subtitle">Practice with our comprehensive test series</p>
+            
+            <div class="test-portal-controls">
+                <div class="search-box">
+                    <input type="text" placeholder="Search tests...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <select id="categoryFilter" class="filter-select">
+                    <option value="all">All Categories</option>
+                    <option value="Physics">Physics</option>
+                    <option value="Chemistry">Chemistry</option>
+                    <option value="Mathematics">Mathematics</option>
+                    <option value="Biology">Biology</option>
+                </select>
+            </div>
+            
+            <div class="tests-container" id="testsContainer">
+                <!-- Tests will be loaded via JavaScript -->
+            </div>
+        </main>
+    </div>
+    
+    <script src="../js/test-portal.js"></script>
+</body>
+</html>

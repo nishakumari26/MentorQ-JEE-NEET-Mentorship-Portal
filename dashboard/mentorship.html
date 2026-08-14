@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentorship - MentorQ</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="dashboard-sidebar">
+            <div class="user-profile">
+                <div class="avatar">
+                    <img src="../images/default-avatar.png" alt="User">
+                </div>
+                <h3 id="username">Loading...</h3>
+                <p id="userrole">Student</p>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Dashboard</a></li>
+                    <li><a href="tests.html"><i class="fas fa-book"></i> Tests</a></li>
+                    <li><a href="mentorship.html" class="active"><i class="fas fa-user-tie"></i> Mentorship</a></li>
+                    <li><a href="progress.html"><i class="fas fa-chart-line"></i> Progress</a></li>
+                    <li><a href="settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+                </ul>
+            </nav>
+            
+            <button id="logoutBtn" class="btn btn-danger"><i class="fas fa-sign-out-alt"></i> Logout</button>
+        </aside>
+        
+        <main class="dashboard-main">
+            <h1>Mentorship Program</h1>
+            <p class="subtitle">Get personalized guidance from top mentors</p>
+            
+            <div class="mentorship-container">
+                <section class="current-mentor">
+                    <h2><i class="fas fa-user-tie"></i> Your Current Mentor</h2>
+                    <div class="mentor-card" id="currentMentor">
+                        <div class="mentor-info">
+                            <div class="mentor-avatar">
+                                <img src="../images/mentor1.jpg" alt="Mentor">
+                            </div>
+                            <div class="mentor-details">
+                                <h3>Dr. Amit Kumar</h3>
+                                <p class="mentor-subject">Physics Mentor | IIT Delhi</p>
+                                <p class="mentor-bio">10+ years experience mentoring JEE toppers</p>
+                                <div class="mentor-rating">
+                                    <span class="stars">★★★★★</span>
+                                    <span class="rating-count">(42 reviews)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mentor-actions">
+                            <button class="btn btn-primary schedule-btn"><i class="fas fa-calendar-alt"></i> Schedule Session</button>
+                            <button class="btn btn-outline message-btn"><i class="fas fa-envelope"></i> Send Message</button>
+                        </div>
+                    </div>
+                </section>
+                
+                <section class="mentor-list">
+                    <h2><i class="fas fa-search"></i> Available Mentors</h2>
+                    <div class="search-filter">
+                        <input type="text" placeholder="Search mentors..." class="search-input">
+                        <select class="filter-select">
+                            <option value="all">All Subjects</option>
+                            <option value="Physics">Physics</option>
+                            <option value="Chemistry">Chemistry</option>
+                            <option value="Mathematics">Mathematics</option>
+                            <option value="Biology">Biology</option>
+                        </select>
+                    </div>
+                    
+                    <div class="mentors-grid" id="mentorsList">
+                        <!-- Mentors will be loaded via JavaScript -->
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>

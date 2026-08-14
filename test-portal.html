@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Portal - MentorQ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="MentorQ Logo">
+            </a>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="test-portal.html" class="active">Test Portal</a></li>
+                <li class="dropdown">
+                    <a href="#">Roles <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="become-mentor.html"><i class="fas fa-chalkboard-teacher"></i> Become Mentor</a></li>
+                        <li><a href="register.html"><i class="fas fa-user-graduate"></i> Student Signup</a></li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="login.html" class="btn btn-primary">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="test-portal-page">
+        <div class="container">
+            <h1>Test Portal</h1>
+            <p class="subtitle">Practice with our comprehensive test series</p>
+            
+            <div class="test-portal-controls">
+                <div class="search-box">
+                    <input type="text" placeholder="Search tests..." id="testSearch">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="filter-group">
+                    <select id="categoryFilter" class="filter-select">
+                        <option value="all">All Categories</option>
+                        <option value="Physics">Physics</option>
+                        <option value="Chemistry">Chemistry</option>
+                        <option value="Mathematics">Mathematics</option>
+                        <option value="Biology">Biology</option>
+                    </select>
+                    <select id="difficultyFilter" class="filter-select">
+                        <option value="all">All Levels</option>
+                        <option value="Easy">Easy</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Hard">Hard</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="test-categories">
+                <h2>Test Categories</h2>
+                <div class="category-tabs">
+                    <button class="category-tab active" data-category="all">All Tests</button>
+                    <button class="category-tab" data-category="full">Full Syllabus</button>
+                    <button class="category-tab" data-category="chapter">Chapter-wise</button>
+                    <button class="category-tab" data-category="mock">Mock Tests</button>
+                    <button class="category-tab" data-category="previous">Previous Year</button>
+                </div>
+            </div>
+            
+            <div class="tests-container" id="testsContainer">
+                <!-- Tests will be loaded via JavaScript -->
+                <div class="test-card">
+                    <div class="test-header">
+                        <h3>JEE Advanced Mock Test #1</h3>
+                        <span class="test-category physics">Physics</span>
+                        <span class="test-difficulty hard">Hard</span>
+                    </div>
+                    <div class="test-details">
+                        <p><i class="fas fa-clock"></i> 180 mins</p>
+                        <p><i class="fas fa-question-circle"></i> 60 questions</p>
+                        <p><i class="fas fa-star"></i> 240 marks</p>
+                    </div>
+                    <div class="test-actions">
+                        <button class="btn btn-primary start-test">Start Test</button>
+                    </div>
+                </div>
+                
+                <!-- More test cards will be added here -->
+            </div>
+            
+            <div class="test-info-section">
+                <h2>How Our Tests Work</h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <h3>Computer-Based</h3>
+                        <p>Simulates actual JEE/NEET exam environment</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3>Detailed Analytics</h3>
+                        <p>Get insights on strengths and weaknesses</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Timed Tests</h3>
+                        <p>Practice time management under pressure</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Comprehensive Solutions</h3>
+                        <p>Detailed explanations for every question</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <!-- Same footer as index.html -->
+    </footer>
+
+    <script src="js/test-portal.js"></script>
+</body>
+</html>

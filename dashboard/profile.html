@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - MentorQ</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="dashboard-sidebar">
+            <div class="user-profile">
+                <div class="avatar">
+                    <img src="../images/default-avatar.png" alt="User">
+                </div>
+                <h3 id="username">Loading...</h3>
+                <p id="userrole">Student</p>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Dashboard</a></li>
+                    <li><a href="tests.html"><i class="fas fa-book"></i> Tests</a></li>
+                    <li><a href="mentorship.html"><i class="fas fa-user-tie"></i> Mentorship</a></li>
+                    <li><a href="progress.html"><i class="fas fa-chart-line"></i> Progress</a></li>
+                    <li><a href="profile.html" class="active"><i class="fas fa-user"></i> Profile</a></li>
+                </ul>
+            </nav>
+            
+            <button id="logoutBtn" class="btn btn-danger"><i class="fas fa-sign-out-alt"></i> Logout</button>
+        </aside>
+        
+        <main class="dashboard-main">
+            <h1>My Profile</h1>
+            <p class="subtitle">Manage your account information</p>
+            
+            <div class="profile-container">
+                <div class="profile-header">
+                    <div class="profile-avatar">
+                        <img src="../images/default-avatar.png" alt="Profile" id="profileImage">
+                        <button class="btn btn-outline change-avatar-btn">Change Photo</button>
+                    </div>
+                    <div class="profile-info">
+                        <h2 id="profileName">Nisha Kumari</h2>
+                        <p class="profile-role">Student</p>
+                        <p class="profile-email">nishubarnwal300@gmail.com</p>
+                    </div>
+                </div>
+                
+                <div class="profile-tabs">
+                    <button class="tab-btn active" data-tab="personal">Personal Info</button>
+                    <button class="tab-btn" data-tab="academic">Academic Details</button>
+                    <button class="tab-btn" data-tab="security">Security</button>
+                </div>
+                
+                <div class="tab-content active" id="personal-tab">
+                    <form id="personalInfoForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name</label>
+                                <input type="text" id="fullName" value="Nisha Kumari">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" value="+91 9876543210">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" value="nishubarnwal300@gmail.com" readonly>
+                        </div>
+                        <div class="form-group">
+                            <label for="dob">Date of Birth</label>
+                            <input type="date" id="dob" value="2005-05-15">
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Address</label>
+                            <textarea id="address" rows="3">123 Student Street, Mumbai, India</textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Save Changes</button>
+                    </form>
+                </div>
+                
+                <div class="tab-content" id="academic-tab">
+                    <form id="academicInfoForm">
+                        <div class="form-group">
+                            <label for="educationLevel">Education Level</label>
+                            <select id="educationLevel">
+                                <option value="11th">11th Grade</option>
+                                <option value="12th" selected>12th Grade</option>
+                                <option value="dropper">Dropper</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="targetExam">Target Exam</label>
+                            <select id="targetExam">
+                                <option value="JEE Main">JEE Main</option>
+                                <option value="JEE Advanced" selected>JEE Advanced</option>
+                                <option value="NEET">NEET</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="school">School/College</label>
+                            <input type="text" id="school" value="Delhi Public School">
+                        </div>
+                        <div class="form-group">
+                            <label>Weak Subjects</label>
+                            <div class="checkbox-group">
+                                <label><input type="checkbox" name="weakSubjects" value="Physics"> Physics</label>
+                                <label><input type="checkbox" name="weakSubjects" value="Chemistry" checked> Chemistry</label>
+                                <label><input type="checkbox" name="weakSubjects" value="Mathematics"> Mathematics</label>
+                                <label><input type="checkbox" name="weakSubjects" value="Biology"> Biology</label>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Save Changes</button>
+                    </form>
+                </div>
+                
+                <div class="tab-content" id="security-tab">
+                    <form id="securityForm">
+                        <div class="form-group">
+                            <label for="currentPassword">Current Password</label>
+                            <input type="password" id="currentPassword">
+                        </div>
+                        <div class="form-group">
+                            <label for="newPassword">New Password</label>
+                            <input type="password" id="newPassword">
+                        </div>
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm New Password</label>
+                            <input type="password" id="confirmPassword">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Change Password</button>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>
